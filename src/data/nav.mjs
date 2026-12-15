@@ -25,6 +25,7 @@
 export const mainNav = [
   { label: 'Blog', href: '/blog/' },
   { label: 'Documentation', id: 'docs', children: [
+    { label: 'Why Hop', href: '/docs/why-hop/' },
     { label: 'Getting started', href: '/manual/latest/getting-started/' },
     { label: 'User manual', href: '/manual/latest/' },
     { label: 'Developer documentation', href: '/dev-manual/latest/' },
@@ -60,6 +61,7 @@ export const downloadCta = { label: 'Download', href: '/download/' }
 
 export const footerNav = [
   { title: 'Documentation', links: [
+    { label: 'Why Hop', href: '/docs/why-hop/' },
     { label: 'Getting started', href: '/manual/latest/getting-started/' },
     { label: 'User manual', href: '/manual/latest/' },
     { label: 'Developer docs', href: '/dev-manual/latest/' },
